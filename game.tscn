@@ -1,0 +1,129 @@
+[gd_scene load_steps=41 format=3 uid="uid://cg4vxxgrgwhkd"]
+
+[ext_resource type="PackedScene" uid="uid://bo7ohg4sqgsyo" path="res://ui_player_turn.tscn" id="1_80nbo"]
+[ext_resource type="Script" uid="uid://cjqhaje0i76uq" path="res://game.gd" id="1_e2o6t"]
+[ext_resource type="Script" uid="uid://dv6t1u40i44rr" path="res://Cards/card.gd" id="2_e8heu"]
+[ext_resource type="Resource" uid="uid://b0mm07obffx7t" path="res://Cards/Forest/card_forest_5.tres" id="3_rvswv"]
+[ext_resource type="Resource" uid="uid://dxkpov6as3tmg" path="res://Cards/Forest/card_forest_6.tres" id="4_boyg6"]
+[ext_resource type="Resource" uid="uid://dpbjfinccrh5f" path="res://Cards/Forest/card_forest_7.tres" id="5_e36ub"]
+[ext_resource type="Resource" uid="uid://b8001824cbnoi" path="res://Cards/Forest/card_forest_8.tres" id="6_hb5m1"]
+[ext_resource type="Resource" uid="uid://beyjplr0hvuyi" path="res://Cards/Forest/card_forest_9.tres" id="7_x5p1p"]
+[ext_resource type="Resource" uid="uid://c8rdkigre5rxq" path="res://Cards/Forest/card_forest_10.tres" id="8_qhcbd"]
+[ext_resource type="Resource" uid="uid://ccsoomwg2k6ho" path="res://Cards/Forest/card_forest_11.tres" id="9_f1jbl"]
+[ext_resource type="Resource" uid="uid://cw27jeryopnhb" path="res://Cards/Magic/card_magic_5.tres" id="10_vaj68"]
+[ext_resource type="Resource" uid="uid://0sptw1qa6r6" path="res://Cards/Magic/card_magic_6.tres" id="11_i2p71"]
+[ext_resource type="Resource" uid="uid://dtlfvk2vcb5d6" path="res://Cards/Magic/card_magic_7.tres" id="12_xa8c5"]
+[ext_resource type="Resource" uid="uid://dll5e8ym8htx2" path="res://Cards/Magic/card_magic_8.tres" id="13_5b14r"]
+[ext_resource type="Resource" uid="uid://chfgtewrxs6xx" path="res://Cards/Magic/card_magic_9.tres" id="14_bnpwn"]
+[ext_resource type="Resource" uid="uid://dcfbh6p68ih50" path="res://Cards/Magic/card_magic_10.tres" id="15_36jdj"]
+[ext_resource type="Resource" uid="uid://bprn2s0lw10kq" path="res://Cards/Magic/card_magic_11.tres" id="16_xfvwf"]
+[ext_resource type="Resource" uid="uid://ddj1n702ol8rc" path="res://Cards/Noble/card_noble_5.tres" id="17_dhpj7"]
+[ext_resource type="PackedScene" uid="uid://cl7lstr4sikyy" path="res://ui_player_preparearmy.tscn" id="17_e8heu"]
+[ext_resource type="Resource" uid="uid://drwq7y6sblt8c" path="res://Cards/Noble/card_noble_6.tres" id="18_7knny"]
+[ext_resource type="Resource" uid="uid://yt4otf763xkp" path="res://Cards/Noble/card_noble_7.tres" id="19_082n1"]
+[ext_resource type="Resource" uid="uid://cvh8lsllgurrs" path="res://Cards/Noble/card_noble_8.tres" id="20_xex6t"]
+[ext_resource type="Resource" uid="uid://bwttxrfwelvrj" path="res://Cards/Noble/card_noble_9.tres" id="21_aa0lp"]
+[ext_resource type="Resource" uid="uid://byohvxfndyq43" path="res://Cards/Noble/card_noble_10.tres" id="22_iu0sx"]
+[ext_resource type="Resource" uid="uid://cm0s05jss6j1c" path="res://Cards/Noble/card_noble_11.tres" id="23_4v2jo"]
+[ext_resource type="Resource" uid="uid://bdaxw8ahka1ca" path="res://Cards/Sky/card_sky_5.tres" id="24_l1i01"]
+[ext_resource type="Resource" uid="uid://dq0enajklnwtp" path="res://Cards/Sky/card_sky_6.tres" id="25_r62pu"]
+[ext_resource type="Resource" uid="uid://dshhxkjirxk8q" path="res://Cards/Sky/card_sky_7.tres" id="26_klri6"]
+[ext_resource type="Resource" uid="uid://chcoho6ljca7h" path="res://Cards/Sky/card_sky_8.tres" id="27_eu6ph"]
+[ext_resource type="Resource" uid="uid://blja4qewl4ea4" path="res://Cards/Sky/card_sky_9.tres" id="28_edr7y"]
+[ext_resource type="Resource" uid="uid://dy40n1fyai0ei" path="res://Cards/Sky/card_sky_10.tres" id="29_kq12w"]
+[ext_resource type="Resource" uid="uid://bhoylvcxisd88" path="res://Cards/Sky/card_sky_11.tres" id="30_t46w6"]
+
+[sub_resource type="ProceduralSkyMaterial" id="ProceduralSkyMaterial_80nbo"]
+sky_horizon_color = Color(1.02459, 1.04184, 1.06584, 1)
+ground_bottom_color = Color(0.635294, 0.733333, 0.509804, 1)
+ground_horizon_color = Color(1.02459, 1.04184, 1.06584, 1)
+
+[sub_resource type="Sky" id="Sky_e2o6t"]
+sky_material = SubResource("ProceduralSkyMaterial_80nbo")
+
+[sub_resource type="Environment" id="Environment_feb5d"]
+background_mode = 2
+sky = SubResource("Sky_e2o6t")
+tonemap_mode = 2
+
+[sub_resource type="PlaneMesh" id="PlaneMesh_feb5d"]
+size = Vector2(25, 25)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_fc0e3"]
+albedo_color = Color(0.316257, 0.361122, 0.19888, 1)
+
+[sub_resource type="BoxMesh" id="BoxMesh_mwb40"]
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_80nbo"]
+albedo_color = Color(1, 0, 0, 1)
+
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_e2o6t"]
+albedo_color = Color(0.390744, 0.470064, 1, 1)
+
+[node name="Game" type="Node3D"]
+script = ExtResource("1_e2o6t")
+all_cards = Array[ExtResource("2_e8heu")]([ExtResource("3_rvswv"), ExtResource("4_boyg6"), ExtResource("5_e36ub"), ExtResource("6_hb5m1"), ExtResource("7_x5p1p"), ExtResource("8_qhcbd"), ExtResource("9_f1jbl"), ExtResource("10_vaj68"), ExtResource("11_i2p71"), ExtResource("12_xa8c5"), ExtResource("13_5b14r"), ExtResource("14_bnpwn"), ExtResource("15_36jdj"), ExtResource("16_xfvwf"), ExtResource("17_dhpj7"), ExtResource("18_7knny"), ExtResource("19_082n1"), ExtResource("20_xex6t"), ExtResource("21_aa0lp"), ExtResource("22_iu0sx"), ExtResource("23_4v2jo"), ExtResource("24_l1i01"), ExtResource("25_r62pu"), ExtResource("26_klri6"), ExtResource("27_eu6ph"), ExtResource("28_edr7y"), ExtResource("29_kq12w"), ExtResource("30_t46w6")])
+
+[node name="World" type="Node3D" parent="."]
+
+[node name="WorldEnvironment" type="WorldEnvironment" parent="World"]
+environment = SubResource("Environment_feb5d")
+
+[node name="DirectionalLight3D" type="DirectionalLight3D" parent="World"]
+transform = Transform3D(-0.866025, -0.433013, 0.25, 0, 0.5, 0.866025, -0.5, 0.75, -0.433013, 0, 0, 0)
+shadow_enabled = true
+
+[node name="Ground" type="MeshInstance3D" parent="World"]
+mesh = SubResource("PlaneMesh_feb5d")
+skeleton = NodePath("../..")
+surface_material_override/0 = SubResource("StandardMaterial3D_fc0e3")
+
+[node name="EnemyArmy" type="Node3D" parent="."]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="EnemyArmy"]
+mesh = SubResource("BoxMesh_mwb40")
+skeleton = NodePath("../../World/Ground")
+surface_material_override/0 = SubResource("StandardMaterial3D_80nbo")
+
+[node name="MeshInstance3D2" type="MeshInstance3D" parent="EnemyArmy"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -2)
+mesh = SubResource("BoxMesh_mwb40")
+skeleton = NodePath("../../World/Ground")
+surface_material_override/0 = SubResource("StandardMaterial3D_80nbo")
+
+[node name="MeshInstance3D3" type="MeshInstance3D" parent="EnemyArmy"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -4)
+mesh = SubResource("BoxMesh_mwb40")
+skeleton = NodePath("../../World/Ground")
+surface_material_override/0 = SubResource("StandardMaterial3D_80nbo")
+
+[node name="MeshInstance3D4" type="MeshInstance3D" parent="EnemyArmy"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -6)
+mesh = SubResource("BoxMesh_mwb40")
+skeleton = NodePath("../../World/Ground")
+surface_material_override/0 = SubResource("StandardMaterial3D_80nbo")
+
+[node name="MeshInstance3D5" type="MeshInstance3D" parent="EnemyArmy"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, -8)
+mesh = SubResource("BoxMesh_mwb40")
+skeleton = NodePath("../../World/Ground")
+surface_material_override/0 = SubResource("StandardMaterial3D_80nbo")
+
+[node name="OwnArmy" type="Node3D" parent="."]
+
+[node name="MeshInstance3D" type="MeshInstance3D" parent="OwnArmy"]
+transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0, 3)
+mesh = SubResource("BoxMesh_mwb40")
+skeleton = NodePath("../../World/Ground")
+surface_material_override/0 = SubResource("StandardMaterial3D_e2o6t")
+
+[node name="UiPlayerPrepareArmy" parent="." instance=ExtResource("17_e8heu")]
+unique_name_in_owner = true
+
+[node name="UiPlayerTurn" parent="." instance=ExtResource("1_80nbo")]
+unique_name_in_owner = true
+
+[node name="Camera3D" type="Camera3D" parent="."]
+transform = Transform3D(1, 0, 0, 0, 0.685336, 0.728227, 0, -0.728227, 0.685336, 0, 3.5864, 6.04305)
+current = true
+fov = 55.0

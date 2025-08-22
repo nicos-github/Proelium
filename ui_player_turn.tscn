@@ -1,0 +1,74 @@
+[gd_scene load_steps=2 format=3 uid="uid://bo7ohg4sqgsyo"]
+
+[ext_resource type="Script" uid="uid://wubcv7vrqpko" path="res://ui_player_turn.gd" id="1_m2u1m"]
+
+[node name="UiPlayerTurn" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_m2u1m")
+
+[node name="EnemyCard" type="Control" parent="."]
+unique_name_in_owner = true
+layout_mode = 1
+anchors_preset = 5
+anchor_left = 0.5
+anchor_right = 0.5
+offset_left = -20.0
+offset_top = 209.0
+offset_right = 20.0
+offset_bottom = 249.0
+grow_horizontal = 2
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -160.0
+offset_top = -293.0
+offset_right = 161.0
+offset_bottom = -244.0
+grow_horizontal = 2
+grow_vertical = 0
+text = "Defend yourself!
+Choose as many troops as you like to defend."
+horizontal_alignment = 1
+
+[node name="CardContainer" type="HBoxContainer" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(1024, 256)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -512.0
+offset_top = -256.0
+offset_right = 512.0
+grow_horizontal = 2
+grow_vertical = 0
+alignment = 1
+
+[node name="BtnSendTroops" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -155.5
+offset_top = -237.0
+offset_right = 155.5
+offset_bottom = -206.0
+grow_horizontal = 2
+grow_vertical = 0
+text = "Send out selected troops to the enemy!"
+
+[connection signal="pressed" from="BtnSendTroops" to="." method="_on_btn_send_troops_pressed"]

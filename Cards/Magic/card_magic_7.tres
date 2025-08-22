@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Card" load_steps=2 format=3 uid="uid://dtlfvk2vcb5d6"]
+
+[ext_resource type="Script" uid="uid://dv6t1u40i44rr" path="res://Cards/card.gd" id="1_rlkf4"]
+
+[resource]
+script = ExtResource("1_rlkf4")
+card_name = "Magier"
+faction = 1
+score = 7

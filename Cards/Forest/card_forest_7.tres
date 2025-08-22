@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Card" load_steps=2 format=3 uid="uid://dpbjfinccrh5f"]
+
+[ext_resource type="Script" uid="uid://dv6t1u40i44rr" path="res://Cards/card.gd" id="1_01lmt"]
+
+[resource]
+script = ExtResource("1_01lmt")
+card_name = "Waldbürger"
+faction = 0
+score = 7

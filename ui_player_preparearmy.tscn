@@ -1,0 +1,62 @@
+[gd_scene load_steps=2 format=3 uid="uid://cl7lstr4sikyy"]
+
+[ext_resource type="Script" uid="uid://bof5etinilc6u" path="res://ui_player_preparearmy.gd" id="1_ijli2"]
+
+[node name="UiPlayerPrepareArmy" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_ijli2")
+
+[node name="Label" type="Label" parent="."]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -160.0
+offset_top = -293.0
+offset_right = 161.0
+offset_bottom = -244.0
+grow_horizontal = 2
+grow_vertical = 0
+text = "Prepare your armies!
+Select 5 cards to attack your enemy with. "
+horizontal_alignment = 1
+
+[node name="CardContainer" type="HBoxContainer" parent="."]
+unique_name_in_owner = true
+custom_minimum_size = Vector2(1024, 256)
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -658.0
+offset_top = -256.0
+offset_right = 658.0
+grow_horizontal = 2
+grow_vertical = 0
+alignment = 1
+
+[node name="BtnSendArmy" type="Button" parent="."]
+layout_mode = 1
+anchors_preset = 7
+anchor_left = 0.5
+anchor_top = 1.0
+anchor_right = 0.5
+anchor_bottom = 1.0
+offset_left = -155.5
+offset_top = -237.0
+offset_right = 155.5
+offset_bottom = -206.0
+grow_horizontal = 2
+grow_vertical = 0
+text = "Send out selected troops to the enemy!"
+
+[connection signal="pressed" from="BtnSendArmy" to="." method="_on_btn_send_army_pressed"]

@@ -1,0 +1,9 @@
+[gd_resource type="Resource" script_class="Card" load_steps=2 format=3 uid="uid://chcoho6ljca7h"]
+
+[ext_resource type="Script" uid="uid://dv6t1u40i44rr" path="res://Cards/card.gd" id="1_5oftd"]
+
+[resource]
+script = ExtResource("1_5oftd")
+card_name = "Heronarmee"
+faction = 3
+score = 8
